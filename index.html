@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUGX Gaming - Best Gaming Site Ever</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body class="bg-gray-900 text-white font-sans">
+  <!-- Navigation -->
+  <nav class="fixed w-full top-0 z-50 bg-blue-600 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+          <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center">
+            <span class="text-blue-600 font-bold text-lg">X</span>
+          </div>
+          <span class="text-2xl font-bold text-white">LUGX</span>
+        </div>
+
+        <!-- Menu Toggle Button -->
+        <button class="menu-toggle hidden md:hidden text-white text-2xl">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+
+        <!-- Menu Items -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#home" class="hover:text-gray-100 transition">Home</a>
+          <a href="#browse" class="hover:text-gray-100 transition">Browse</a>
+          <a href="#details" class="hover:text-gray-100 transition">Details</a>
+          <a href="#streams" class="hover:text-gray-100 transition">Streams</a>
+          <a href="#profile" class="hover:text-gray-100 transition">Profile</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative bg-gradient-to-br from-blue-600 to-blue-700 pt-32 pb-20 px-4">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <!-- Left Content -->
+        <div class="animate-slide-in">
+          <p class="section-title mb-4">Welcome to LUGX</p>
+          <h1 class="heading-xl mb-6 leading-tight">
+            BEST GAMING SITE <br>
+            <span class="text-white relative">
+              EVER!
+              <svg class="absolute -bottom-4 left-0 w-full h-2" viewBox="0 0 200 20" preserveAspectRatio="none">
+                <path d="M0,10 Q50,0 100,10 T200,10" fill="none" stroke="#ff6b6b" stroke-width="3"/>
+              </svg>
+            </span>
+          </h1>
+          
+          <p class="text-gray-100 text-lg mb-8 leading-relaxed">
+            LUGX Gaming is a premium destination for gamers. Discover trending games, exclusive deals, and connect with the gaming community.
+          </p>
+
+          <!-- Search Bar -->
+          <div class="flex flex-col sm:flex-row gap-3 mb-8">
+            <input 
+              type="search" 
+              placeholder="Type Something" 
+              class="flex-1 px-4 py-3 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-red-500"
+            >
+            <button data-action="search" class="btn-secondary whitespace-nowrap">
+              Search Now
+            </button>
+          </div>
+
+          <!-- Price Info -->
+          <div class="flex items-center gap-4">
+            <span class="text-4xl font-bold">$22</span>
+            <span class="bg-red-500 text-white px-4 py-2 rounded-lg font-semibold">-40%</span>
+          </div>
+        </div>
+
+        <!-- Right Hero Image -->
+        <div class="hidden md:block">
+          <div class="rounded-lg overflow-hidden h-96">
+            <img src="picture/banner-image.jpeg" alt="Hero Banner" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="bg-gray-800 py-16 px-4">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Feature 1 -->
+        <div class="card-hover bg-gray-700 p-8 rounded-lg text-center hover:bg-blue-600 transition-colors">
+          <div class="mb-4">
+            <img src="picture/categories-01.jpeg" alt="Free Storage" class="w-16 h-16 mx-auto rounded-md object-cover">
+          </div>
+          <h3 class="text-xl font-bold mb-2">Free Storage</h3>
+          <p class="text-gray-300 text-sm">Cloud storage for your gaming library</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="card-hover bg-gray-700 p-8 rounded-lg text-center hover:bg-blue-600 transition-colors">
+          <div class="mb-4">
+            <img src="picture/categories-03.jpeg" alt="User More" class="w-16 h-16 mx-auto rounded-md object-cover">
+          </div>
+          <h3 class="text-xl font-bold mb-2">User More</h3>
+          <p class="text-gray-300 text-sm">Connect with other gamers online</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="card-hover bg-gray-700 p-8 rounded-lg text-center hover:bg-blue-600 transition-colors">
+          <div class="mb-4">
+            <img src="picture/categories-04.jpeg" alt="Reply Ready" class="w-16 h-16 mx-auto rounded-md object-cover">
+          </div>
+          <h3 class="text-xl font-bold mb-2">Reply Ready</h3>
+          <p class="text-gray-300 text-sm">Quick customer support always available</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="card-hover bg-gray-700 p-8 rounded-lg text-center hover:bg-blue-600 transition-colors">
+          <div class="mb-4">
+            <img src="picture/categories-05.jpeg" alt="Easy Layout" class="w-16 h-16 mx-auto rounded-md object-cover">
+          </div>
+          <h3 class="text-xl font-bold mb-2">Easy Layout</h3>
+          <p class="text-gray-300 text-sm">Intuitive interface designed for gamers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trending Games Section -->
+  <section id="browse" class="bg-gray-900 py-20 px-4">
+    <div class="max-w-7xl mx-auto">
+      <!-- Section Header -->
+      <div class="mb-12">
+        <p class="section-title mb-2">Trending</p>
+        <h2 class="heading-xl">Trending Games</h2>
+      </div>
+
+      <!-- Games Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Game Card 1 -->
+        <div class="card-hover group cursor-pointer">
+          <div class="relative mb-6 overflow-hidden rounded-lg h-64">
+            <img src="picture/top-game-01.jpeg" alt="Assassin Creed" class="w-full h-full object-cover">
+            <div class="absolute top-4 right-4 bg-blue-600 px-3 py-1 rounded text-sm font-semibold">Action</div>
+          </div>
+          
+          <div class="flex justify-between items-start mb-4">
+            <div>
+              <p class="text-gray-400 text-sm mb-2">Game Title</p>
+              <h3 class="text-2xl font-bold">Assassin Creed</h3>
+            </div>
+            <div class="text-right">
+              <p class="line-through text-gray-500">$28</p>
+              <p class="text-2xl font-bold text-green-400">$20</p>
+            </div>
+          </div>
+
+          <button class="w-full btn-primary text-sm">View Details</button>
+        </div>
+
+        <!-- Game Card 2 -->
+        <div class="card-hover group cursor-pointer">
+          <div class="relative mb-6 overflow-hidden rounded-lg h-64">
+            <img src="picture/top-game-02.jpeg" alt="The Witcher" class="w-full h-full object-cover">
+            <div class="absolute top-4 right-4 bg-blue-600 px-3 py-1 rounded text-sm font-semibold">RPG</div>
+          </div>
+          
+          <div class="flex justify-between items-start mb-4">
+            <div>
+              <p class="text-gray-400 text-sm mb-2">Game Title</p>
+              <h3 class="text-2xl font-bold">The Witcher</h3>
+            </div>
+            <div class="text-right">
+              <p class="line-through text-gray-500">$50</p>
+              <p class="text-2xl font-bold text-green-400">$44</p>
+            </div>
+          </div>
+
+          <button class="w-full btn-primary text-sm">View Details</button>
+        </div>
+
+        <!-- Game Card 3 -->
+        <div class="card-hover group cursor-pointer">
+          <div class="relative mb-6 overflow-hidden rounded-lg h-64">
+            <img src="picture/top-game-03.jpeg" alt="Elden Ring" class="w-full h-full object-cover">
+            <div class="absolute top-4 right-4 bg-blue-600 px-3 py-1 rounded text-sm font-semibold">Adventure</div>
+          </div>
+          
+          <div class="flex justify-between items-start mb-4">
+            <div>
+              <p class="text-gray-400 text-sm mb-2">Game Title</p>
+              <h3 class="text-2xl font-bold">Elden Ring</h3>
+            </div>
+            <div class="text-right">
+              <p class="line-through text-gray-500">$60</p>
+              <p class="text-2xl font-bold text-green-400">$48</p>
+            </div>
+          </div>
+
+          <button class="w-full btn-primary text-sm">View Details</button>
+        </div>
+
+        <!-- Game Card 4 -->
+        <div class="card-hover group cursor-pointer">
+          <div class="relative mb-6 overflow-hidden rounded-lg h-64">
+            <img src="picture/top-game-04.jpeg" alt="Starfield" class="w-full h-full object-cover">
+            <div class="absolute top-4 right-4 bg-blue-600 px-3 py-1 rounded text-sm font-semibold">Strategy</div>
+          </div>
+          
+          <div class="flex justify-between items-start mb-4">
+            <div>
+              <p class="text-gray-400 text-sm mb-2">Game Title</p>
+              <h3 class="text-2xl font-bold">Starfield</h3>
+            </div>
+            <div class="text-right">
+              <p class="line-through text-gray-500">$70</p>
+              <p class="text-2xl font-bold text-green-400">$56</p>
+            </div>
+          </div>
+
+          <button class="w-full btn-primary text-sm">View Details</button>
+        </div>
+
+        <!-- Game Card 5 -->
+        <div class="card-hover group cursor-pointer">
+          <div class="relative mb-6 overflow-hidden rounded-lg h-64">
+            <img src="picture/top-game-05.jpeg" alt="Halo Infinite" class="w-full h-full object-cover">
+            <div class="absolute top-4 right-4 bg-blue-600 px-3 py-1 rounded text-sm font-semibold">Shooter</div>
+          </div>
+          
+          <div class="flex justify-between items-start mb-4">
+            <div>
+              <p class="text-gray-400 text-sm mb-2">Game Title</p>
+              <h3 class="text-2xl font-bold">Halo Infinite</h3>
+            </div>
+            <div class="text-right">
+              <p class="line-through text-gray-500">$40</p>
+              <p class="text-2xl font-bold text-green-400">$32</p>
+            </div>
+          </div>
+
+          <button class="w-full btn-primary text-sm">View Details</button>
+        </div>
+
+        <!-- Game Card 6 -->
+        <div class="card-hover group cursor-pointer">
+          <div class="relative mb-6 overflow-hidden rounded-lg h-64">
+            <img src="picture/top-game-06.jpeg" alt="Final Fantasy" class="w-full h-full object-cover">
+            <div class="absolute top-4 right-4 bg-blue-600 px-3 py-1 rounded text-sm font-semibold">Fantasy</div>
+          </div>
+          
+          <div class="flex justify-between items-start mb-4">
+            <div>
+              <p class="text-gray-400 text-sm mb-2">Game Title</p>
+              <h3 class="text-2xl font-bold">Final Fantasy</h3>
+            </div>
+            <div class="text-right">
+              <p class="line-through text-gray-500">$65</p>
+              <p class="text-2xl font-bold text-green-400">$52</p>
+            </div>
+          </div>
+
+          <button class="w-full btn-primary text-sm">View Details</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 border-t border-gray-700 py-12 px-4">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div>
+          <h4 class="font-bold mb-4">About LUGX</h4>
+          <p class="text-gray-400 text-sm">Premium gaming platform with exclusive deals and community.</p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">Quick Links</h4>
+          <ul class="text-gray-400 text-sm space-y-2">
+            <li><a href="#" class="hover:text-white transition">Browse Games</a></li>
+            <li><a href="#" class="hover:text-white transition">Trending</a></li>
+            <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">Support</h4>
+          <ul class="text-gray-400 text-sm space-y-2">
+            <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+            <li><a href="#" class="hover:text-white transition">Help Center</a></li>
+            <li><a href="#" class="hover:text-white transition">Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">Follow Us</h4>
+          <ul class="text-gray-400 text-sm space-y-2">
+            <li><a href="#" class="hover:text-white transition">Facebook</a></li>
+            <li><a href="#" class="hover:text-white transition">Twitter</a></li>
+            <li><a href="#" class="hover:text-white transition">Discord</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 pt-8 text-center text-gray-400 text-sm">
+        <p>&copy; 2024 LUGX Gaming. All rights reserved. Built with Tailwind CSS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
