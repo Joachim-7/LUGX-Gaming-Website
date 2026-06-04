@@ -16,7 +16,7 @@
   }
 
   .btn-secondary {
-    @apply px-6 py-3 bg-red-500 hover:bg-red-600 rounded-lg font-semibold transition-all duration-300;
+    @apply px-6 py-3 bg-red-600 hover:bg-red-700 rounded-lg font-semibold transition-all duration-300;
   }
 
   .section-title {
