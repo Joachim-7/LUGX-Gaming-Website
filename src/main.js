@@ -1,33 +1,72 @@
-// Mobile menu toggle
 const menuToggle = document.querySelector('.menu-toggle');
-const navMenu = document.querySelector('nav');
+const primaryMenu = document.querySelector('#primary-menu');
+const openIcon = document.querySelector('.menu-icon-open');
+const closeIcon = document.querySelector('.menu-icon-close');
 
-if (menuToggle) {
-  menuToggle.addEventListener('click', () => {
-    navMenu?.classList.toggle('hidden');
-    menuToggle.classList.toggle('active');
-  });
-}
+const setMenuOpen = (isOpen) => {
+  if (!menuToggle || !primaryMenu || !openIcon || !closeIcon) return;
 
-// Search functionality
-const searchBtn = document.querySelector('[data-action="search"]');
-if (searchBtn) {
-  searchBtn.addEventListener('click', () => {
-    const searchInput = document.querySelector('input[type="search"]');
-    if (searchInput && searchInput.value) {
-      console.log('Searching for:', searchInput.value);
-      // Add search logic here
+  primaryMenu.classList.toggle('hidden', !isOpen);
+  menuToggle.setAttribute('aria-expanded', String(isOpen));
+  openIcon.classList.toggle('hidden', isOpen);
+  closeIcon.classList.toggle('hidden', !isOpen);
+};
+
+menuToggle?.addEventListener('click', () => {
+  const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+  setMenuOpen(!isOpen);
+});
+
+document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+  anchor.addEventListener('click', () => {
+    if (window.matchMedia('(max-width: 767px)').matches) {
+      setMenuOpen(false);
     }
   });
-}
+});
 
-// Smooth scroll behavior
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function (e) {
-    e.preventDefault();
-    const target = document.querySelector(this.getAttribute('href'));
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth' });
-    }
+const searchForm = document.querySelector('[data-search-form]');
+const searchInput = document.querySelector('[data-search-input]');
+const resetSearch = document.querySelector('[data-reset-search]');
+const emptyMessage = document.querySelector('[data-search-empty]');
+const gameCards = [...document.querySelectorAll('[data-game-card]')];
+
+const filterGames = (query) => {
+  const normalizedQuery = query.trim().toLowerCase();
+  let visibleCount = 0;
+
+  gameCards.forEach((card) => {
+    const title = card.dataset.title?.toLowerCase() ?? '';
+    const category = card.dataset.category?.toLowerCase() ?? '';
+    const isVisible = !normalizedQuery || title.includes(normalizedQuery) || category.includes(normalizedQuery);
+
+    card.classList.toggle('hidden', !isVisible);
+    if (isVisible) visibleCount += 1;
   });
+
+  emptyMessage?.classList.toggle('hidden', visibleCount !== 0);
+};
+
+searchForm?.addEventListener('submit', (event) => {
+  event.preventDefault();
+  filterGames(searchInput?.value ?? '');
+  document.querySelector('#browse')?.scrollIntoView({ behavior: 'smooth' });
+});
+
+searchInput?.addEventListener('input', () => {
+  filterGames(searchInput.value);
+});
+
+resetSearch?.addEventListener('click', () => {
+  if (searchInput) searchInput.value = '';
+  filterGames('');
+});
+
+const profileForm = document.querySelector('[data-profile-form]');
+const profileMessage = document.querySelector('[data-profile-message]');
+
+profileForm?.addEventListener('submit', (event) => {
+  event.preventDefault();
+  profileMessage?.classList.remove('hidden');
+  profileForm.reset();
 });
